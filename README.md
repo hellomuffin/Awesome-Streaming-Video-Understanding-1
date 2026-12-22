@@ -80,6 +80,7 @@ A curated list of research papers, models, and resources on **streaming**, **onl
 
 ### Streaming / Online Video Understanding Benchmarks
 
+- **IVG-Bench** (2026) - [[Code](https://github.com/SalesforceAIResearch/Interactive-Visual-Gym)] [[Paper](https://arxiv.org/abs/2611.08286)]
 - **OVO-Bench** (2025) - [[Code](https://github.com/JoeLeelyf/OVO-Bench)]
 - **StreamingBench** (2025) - [[Paper](https://arxiv.org/abs/2506.18472)]
 - **OmniMMI** (2025) - [[Paper](https://arxiv.org/pdf/2503.22952)]
